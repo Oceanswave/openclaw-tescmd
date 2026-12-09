@@ -1200,8 +1200,8 @@ packages:
     resolution: {integrity: sha512-ixNtAJndqh173VQ4KodSdJEI6nuioBWI0V1ITNKhZZsO0pEMoDxz539T4FTTbSZ/xIOSuDnzxLVRqBVSvPNE2g==}
     engines: {node: '>=18.0'}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   css-select@7.0.0:
@@ -2355,22 +2355,26 @@ snapshots:
       '@aws-sdk/util-locate-window': 3.965.4
       '@smithy/util-utf8': 2.3.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-crypto/sha256-js@5.2.0':
     dependencies:
       '@aws-crypto/util': 5.2.0
       '@aws-sdk/types': 3.973.1
       tslib: 2.8.1
+    optional: true
 
   '@aws-crypto/supports-web-crypto@5.2.0':
     dependencies:
       tslib: 2.8.1
+    optional: true
 
   '@aws-crypto/util@5.2.0':
     dependencies:
       '@aws-sdk/types': 3.973.1
       '@smithy/util-utf8': 2.3.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/client-sso@3.980.0':
     dependencies:
@@ -2414,6 +2418,7 @@ snapshots:
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
+    optional: true
 
   '@aws-sdk/core@3.973.5':
     dependencies:
@@ -2430,6 +2435,7 @@ snapshots:
       '@smithy/util-middleware': 4.2.8
       '@smithy/util-utf8': 4.2.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/credential-provider-env@3.972.3':
     dependencies:
@@ -2438,6 +2444,7 @@ snapshots:
       '@smithy/property-provider': 4.2.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/credential-provider-http@3.972.5':
     dependencies:
@@ -2451,6 +2458,7 @@ snapshots:
       '@smithy/types': 4.12.0
       '@smithy/util-stream': 4.5.11
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/credential-provider-ini@3.972.3':
     dependencies:
@@ -2470,6 +2478,7 @@ snapshots:
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
+    optional: true
 
   '@aws-sdk/credential-provider-login@3.972.3':
     dependencies:
@@ -2483,6 +2492,7 @@ snapshots:
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
+    optional: true
 
   '@aws-sdk/credential-provider-node@3.972.4':
     dependencies:
@@ -2500,6 +2510,7 @@ snapshots:
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
+    optional: true
 
   '@aws-sdk/credential-provider-process@3.972.3':
     dependencies:
@@ -2509,6 +2520,7 @@ snapshots:
       '@smithy/shared-ini-file-loader': 4.4.3
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/credential-provider-sso@3.972.3':
     dependencies:
@@ -2522,6 +2534,7 @@ snapshots:
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
+    optional: true
 
   '@aws-sdk/credential-provider-web-identity@3.972.3':
     dependencies:
@@ -2534,6 +2547,7 @@ snapshots:
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
+    optional: true
 
   '@aws-sdk/middleware-host-header@3.972.3':
     dependencies:
@@ -2541,12 +2555,14 @@ snapshots:
       '@smithy/protocol-http': 5.3.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/middleware-logger@3.972.3':
     dependencies:
       '@aws-sdk/types': 3.973.1
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/middleware-recursion-detection@3.972.3':
     dependencies:
@@ -2555,6 +2571,7 @@ snapshots:
       '@smithy/protocol-http': 5.3.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/middleware-user-agent@3.972.5':
     dependencies:
@@ -2565,6 +2582,7 @@ snapshots:
       '@smithy/protocol-http': 5.3.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/nested-clients@3.980.0':
     dependencies:
@@ -2608,6 +2626,7 @@ snapshots:
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
+    optional: true
 
   '@aws-sdk/region-config-resolver@3.972.3':
     dependencies:
@@ -2616,6 +2635,7 @@ snapshots:
       '@smithy/node-config-provider': 4.3.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/token-providers@3.980.0':
     dependencies:
@@ -2628,11 +2648,13 @@ snapshots:
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
+    optional: true
 
   '@aws-sdk/types@3.973.1':
     dependencies:
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/util-endpoints@3.980.0':
     dependencies:
@@ -2641,10 +2663,12 @@ snapshots:
       '@smithy/url-parser': 4.2.8
       '@smithy/util-endpoints': 3.2.8
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/util-locate-window@3.965.4':
     dependencies:
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/util-user-agent-browser@3.972.3':
     dependencies:
@@ -2652,6 +2676,7 @@ snapshots:
       '@smithy/types': 4.12.0
       bowser: 2.13.1
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/util-user-agent-node@3.972.3':
     dependencies:
@@ -2660,14 +2685,17 @@ snapshots:
       '@smithy/node-config-provider': 4.3.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@aws-sdk/xml-builder@3.972.3':
     dependencies:
       '@smithy/types': 4.12.0
       fast-xml-parser: 5.3.4
       tslib: 2.8.1
+    optional: true
 
-  '@aws/lambda-invoke-store@0.2.3': {}
+  '@aws/lambda-invoke-store@0.2.3':
+    optional: true
 
   '@babel/code-frame@8.0.6':
     dependencies:
@@ -2770,57 +2798,83 @@ snapshots:
       get-east-asian-width: 1.6.0
       marked: 18.0.11
 
-  '@esbuild/aix-ppc64@0.28.2': {}
+  '@esbuild/aix-ppc64@0.28.2':
+    optional: true
 
-  '@esbuild/android-arm64@0.28.2': {}
+  '@esbuild/android-arm64@0.28.2':
+    optional: true
 
-  '@esbuild/android-arm@0.28.2': {}
+  '@esbuild/android-arm@0.28.2':
+    optional: true
 
-  '@esbuild/android-x64@0.28.2': {}
+  '@esbuild/android-x64@0.28.2':
+    optional: true
 
-  '@esbuild/darwin-arm64@0.28.2': {}
+  '@esbuild/darwin-arm64@0.28.2':
+    optional: true
 
-  '@esbuild/darwin-x64@0.28.2': {}
+  '@esbuild/darwin-x64@0.28.2':
+    optional: true
 
-  '@esbuild/freebsd-arm64@0.28.2': {}
+  '@esbuild/freebsd-arm64@0.28.2':
+    optional: true
 
-  '@esbuild/freebsd-x64@0.28.2': {}
+  '@esbuild/freebsd-x64@0.28.2':
+    optional: true
 
-  '@esbuild/linux-arm64@0.28.2': {}
+  '@esbuild/linux-arm64@0.28.2':
+    optional: true
 
-  '@esbuild/linux-arm@0.28.2': {}
+  '@esbuild/linux-arm@0.28.2':
+    optional: true
 
-  '@esbuild/linux-ia32@0.28.2': {}
+  '@esbuild/linux-ia32@0.28.2':
+    optional: true
 
-  '@esbuild/linux-loong64@0.28.2': {}
+  '@esbuild/linux-loong64@0.28.2':
+    optional: true
 
-  '@esbuild/linux-mips64el@0.28.2': {}
+  '@esbuild/linux-mips64el@0.28.2':
+    optional: true
 
-  '@esbuild/linux-ppc64@0.28.2': {}
+  '@esbuild/linux-ppc64@0.28.2':
+    optional: true
 
-  '@esbuild/linux-riscv64@0.28.2': {}
+  '@esbuild/linux-riscv64@0.28.2':
+    optional: true
 
-  '@esbuild/linux-s390x@0.28.2': {}
+  '@esbuild/linux-s390x@0.28.2':
+    optional: true
 
-  '@esbuild/linux-x64@0.28.2': {}
+  '@esbuild/linux-x64@0.28.2':
+    optional: true
 
-  '@esbuild/netbsd-arm64@0.28.2': {}
+  '@esbuild/netbsd-arm64@0.28.2':
+    optional: true
 
-  '@esbuild/netbsd-x64@0.28.2': {}
+  '@esbuild/netbsd-x64@0.28.2':
+    optional: true
 
-  '@esbuild/openbsd-arm64@0.28.2': {}
+  '@esbuild/openbsd-arm64@0.28.2':
+    optional: true
 
-  '@esbuild/openbsd-x64@0.28.2': {}
+  '@esbuild/openbsd-x64@0.28.2':
+    optional: true
 
-  '@esbuild/openharmony-arm64@0.28.2': {}
+  '@esbuild/openharmony-arm64@0.28.2':
+    optional: true
 
-  '@esbuild/sunos-x64@0.28.2': {}
+  '@esbuild/sunos-x64@0.28.2':
+    optional: true
 
-  '@esbuild/win32-arm64@0.28.2': {}
+  '@esbuild/win32-arm64@0.28.2':
+    optional: true
 
-  '@esbuild/win32-ia32@0.28.2': {}
+  '@esbuild/win32-ia32@0.28.2':
+    optional: true
 
-  '@esbuild/win32-x64@0.28.2': {}
+  '@esbuild/win32-x64@0.28.2':
+    optional: true
 
   '@google/genai@2.27.0(@modelcontextprotocol/sdk@1.32.0(supports-color@7.2.0)(zod@4.6.5))(supports-color@7.2.0)':
     dependencies:
@@ -2882,57 +2936,83 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@koromix/koffi-android-arm64@3.3.2': {}
+  '@koromix/koffi-android-arm64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-android-x64@3.3.2': {}
+  '@koromix/koffi-android-x64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-darwin-arm64@3.3.2': {}
+  '@koromix/koffi-darwin-arm64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-darwin-x64@3.3.2': {}
+  '@koromix/koffi-darwin-x64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-freebsd-arm64@3.3.2': {}
+  '@koromix/koffi-freebsd-arm64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-freebsd-ia32@3.3.2': {}
+  '@koromix/koffi-freebsd-ia32@3.3.2':
+    optional: true
 
-  '@koromix/koffi-freebsd-x64@3.3.2': {}
+  '@koromix/koffi-freebsd-x64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-linux-arm64@3.3.2': {}
+  '@koromix/koffi-linux-arm64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-linux-arm@3.3.2': {}
+  '@koromix/koffi-linux-arm@3.3.2':
+    optional: true
 
-  '@koromix/koffi-linux-ia32@3.3.2': {}
+  '@koromix/koffi-linux-ia32@3.3.2':
+    optional: true
 
-  '@koromix/koffi-linux-loong64@3.3.2': {}
+  '@koromix/koffi-linux-loong64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-linux-ppc64@3.3.2': {}
+  '@koromix/koffi-linux-ppc64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-linux-riscv64@3.3.2': {}
+  '@koromix/koffi-linux-riscv64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-linux-x64@3.3.2': {}
+  '@koromix/koffi-linux-x64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-openbsd-arm64@3.3.2': {}
+  '@koromix/koffi-openbsd-arm64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-openbsd-ia32@3.3.2': {}
+  '@koromix/koffi-openbsd-ia32@3.3.2':
+    optional: true
 
-  '@koromix/koffi-openbsd-x64@3.3.2': {}
+  '@koromix/koffi-openbsd-x64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-win32-arm64@3.3.2': {}
+  '@koromix/koffi-win32-arm64@3.3.2':
+    optional: true
 
-  '@koromix/koffi-win32-ia32@3.3.2': {}
+  '@koromix/koffi-win32-ia32@3.3.2':
+    optional: true
 
-  '@koromix/koffi-win32-x64@3.3.2': {}
+  '@koromix/koffi-win32-x64@3.3.2':
+    optional: true
 
-  '@lydell/node-pty-darwin-arm64@1.2.0-beta.15': {}
+  '@lydell/node-pty-darwin-arm64@1.2.0-beta.15':
+    optional: true
 
-  '@lydell/node-pty-darwin-x64@1.2.0-beta.15': {}
+  '@lydell/node-pty-darwin-x64@1.2.0-beta.15':
+    optional: true
 
-  '@lydell/node-pty-linux-arm64@1.2.0-beta.15': {}
+  '@lydell/node-pty-linux-arm64@1.2.0-beta.15':
+    optional: true
 
-  '@lydell/node-pty-linux-x64@1.2.0-beta.15': {}
+  '@lydell/node-pty-linux-x64@1.2.0-beta.15':
+    optional: true
 
-  '@lydell/node-pty-win32-arm64@1.2.0-beta.15': {}
+  '@lydell/node-pty-win32-arm64@1.2.0-beta.15':
+    optional: true
 
-  '@lydell/node-pty-win32-x64@1.2.0-beta.15': {}
+  '@lydell/node-pty-win32-x64@1.2.0-beta.15':
+    optional: true
 
   '@lydell/node-pty@1.2.0-beta.15':
     optionalDependencies:
@@ -2960,7 +3040,7 @@ snapshots:
       ajv-formats: 3.0.1
       content-type: 1.0.5
       cors: 2.8.6
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       eventsource: 3.0.7
       eventsource-parser: 3.1.1
       express: 5.2.1(supports-color@7.2.0)
@@ -3001,25 +3081,35 @@ snapshots:
       - ws
       - zod
 
-  '@openclaw/fs-safe-darwin-arm64@0.26.0': {}
+  '@openclaw/fs-safe-darwin-arm64@0.26.0':
+    optional: true
 
-  '@openclaw/fs-safe-darwin-x64@0.26.0': {}
+  '@openclaw/fs-safe-darwin-x64@0.26.0':
+    optional: true
 
-  '@openclaw/fs-safe-freebsd-arm64@0.26.0': {}
+  '@openclaw/fs-safe-freebsd-arm64@0.26.0':
+    optional: true
 
-  '@openclaw/fs-safe-freebsd-x64@0.26.0': {}
+  '@openclaw/fs-safe-freebsd-x64@0.26.0':
+    optional: true
 
-  '@openclaw/fs-safe-linux-arm64-gnu@0.26.0': {}
+  '@openclaw/fs-safe-linux-arm64-gnu@0.26.0':
+    optional: true
 
-  '@openclaw/fs-safe-linux-arm64-musl@0.26.0': {}
+  '@openclaw/fs-safe-linux-arm64-musl@0.26.0':
+    optional: true
 
-  '@openclaw/fs-safe-linux-x64-gnu@0.26.0': {}
+  '@openclaw/fs-safe-linux-x64-gnu@0.26.0':
+    optional: true
 
-  '@openclaw/fs-safe-linux-x64-musl@0.26.0': {}
+  '@openclaw/fs-safe-linux-x64-musl@0.26.0':
+    optional: true
 
-  '@openclaw/fs-safe-win32-arm64-msvc@0.26.0': {}
+  '@openclaw/fs-safe-win32-arm64-msvc@0.26.0':
+    optional: true
 
-  '@openclaw/fs-safe-win32-x64-msvc@0.26.0': {}
+  '@openclaw/fs-safe-win32-x64-msvc@0.26.0':
+    optional: true
 
   '@openclaw/fs-safe@0.26.0':
     optionalDependencies:
@@ -3041,7 +3131,8 @@ snapshots:
 
   '@opentelemetry/semantic-conventions@1.43.0': {}
 
-  '@pkgjs/parseargs@0.11.0': {}
+  '@pkgjs/parseargs@0.11.0':
+    optional: true
 
   '@protobufjs/aspromise@1.1.2': {}
 
@@ -3078,6 +3169,7 @@ snapshots:
     dependencies:
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/config-resolver@4.4.6':
     dependencies:
@@ -3087,6 +3179,7 @@ snapshots:
       '@smithy/util-endpoints': 3.2.8
       '@smithy/util-middleware': 4.2.8
       tslib: 2.8.1
+    optional: true
 
   '@smithy/core@3.22.1':
     dependencies:
@@ -3100,6 +3193,7 @@ snapshots:
       '@smithy/util-utf8': 4.2.0
       '@smithy/uuid': 1.1.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/credential-provider-imds@4.2.8':
     dependencies:
@@ -3108,6 +3202,7 @@ snapshots:
       '@smithy/types': 4.12.0
       '@smithy/url-parser': 4.2.8
       tslib: 2.8.1
+    optional: true
 
   '@smithy/fetch-http-handler@5.3.9':
     dependencies:
@@ -3116,6 +3211,7 @@ snapshots:
       '@smithy/types': 4.12.0
       '@smithy/util-base64': 4.3.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/hash-node@4.2.8':
     dependencies:
@@ -3123,25 +3219,30 @@ snapshots:
       '@smithy/util-buffer-from': 4.2.0
       '@smithy/util-utf8': 4.2.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/invalid-dependency@4.2.8':
     dependencies:
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/is-array-buffer@2.2.0':
     dependencies:
       tslib: 2.8.1
+    optional: true
 
   '@smithy/is-array-buffer@4.2.0':
     dependencies:
       tslib: 2.8.1
+    optional: true
 
   '@smithy/middleware-content-length@4.2.8':
     dependencies:
       '@smithy/protocol-http': 5.3.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/middleware-endpoint@4.4.13':
     dependencies:
@@ -3153,6 +3254,7 @@ snapshots:
       '@smithy/url-parser': 4.2.8
       '@smithy/util-middleware': 4.2.8
       tslib: 2.8.1
+    optional: true
 
   '@smithy/middleware-retry@4.4.30':
     dependencies:
@@ -3165,17 +3267,20 @@ snapshots:
       '@smithy/util-retry': 4.2.8
       '@smithy/uuid': 1.1.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/middleware-serde@4.2.9':
     dependencies:
       '@smithy/protocol-http': 5.3.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/middleware-stack@4.2.8':
     dependencies:
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/node-config-provider@4.3.8':
     dependencies:
@@ -3183,6 +3288,7 @@ snapshots:
       '@smithy/shared-ini-file-loader': 4.4.3
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/node-http-handler@4.4.9':
     dependencies:
@@ -3191,36 +3297,43 @@ snapshots:
       '@smithy/querystring-builder': 4.2.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/property-provider@4.2.8':
     dependencies:
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/protocol-http@5.3.8':
     dependencies:
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/querystring-builder@4.2.8':
     dependencies:
       '@smithy/types': 4.12.0
       '@smithy/util-uri-escape': 4.2.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/querystring-parser@4.2.8':
     dependencies:
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/service-error-classification@4.2.8':
     dependencies:
       '@smithy/types': 4.12.0
+    optional: true
 
   '@smithy/shared-ini-file-loader@4.4.3':
     dependencies:
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/signature-v4@5.3.8':
     dependencies:
@@ -3232,6 +3345,7 @@ snapshots:
       '@smithy/util-uri-escape': 4.2.0
       '@smithy/util-utf8': 4.2.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/smithy-client@4.11.2':
     dependencies:
@@ -3242,44 +3356,53 @@ snapshots:
       '@smithy/types': 4.12.0
       '@smithy/util-stream': 4.5.11
       tslib: 2.8.1
+    optional: true
 
   '@smithy/types@4.12.0':
     dependencies:
       tslib: 2.8.1
+    optional: true
 
   '@smithy/url-parser@4.2.8':
     dependencies:
       '@smithy/querystring-parser': 4.2.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-base64@4.3.0':
     dependencies:
       '@smithy/util-buffer-from': 4.2.0
       '@smithy/util-utf8': 4.2.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-body-length-browser@4.2.0':
     dependencies:
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-body-length-node@4.2.1':
     dependencies:
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-buffer-from@2.2.0':
     dependencies:
       '@smithy/is-array-buffer': 2.2.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-buffer-from@4.2.0':
     dependencies:
       '@smithy/is-array-buffer': 4.2.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-config-provider@4.2.0':
     dependencies:
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-defaults-mode-browser@4.3.29':
     dependencies:
@@ -3287,6 +3410,7 @@ snapshots:
       '@smithy/smithy-client': 4.11.2
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-defaults-mode-node@4.2.32':
     dependencies:
@@ -3297,27 +3421,32 @@ snapshots:
       '@smithy/smithy-client': 4.11.2
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-endpoints@3.2.8':
     dependencies:
       '@smithy/node-config-provider': 4.3.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-hex-encoding@4.2.0':
     dependencies:
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-middleware@4.2.8':
     dependencies:
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-retry@4.2.8':
     dependencies:
       '@smithy/service-error-classification': 4.2.8
       '@smithy/types': 4.12.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-stream@4.5.11':
     dependencies:
@@ -3329,24 +3458,29 @@ snapshots:
       '@smithy/util-hex-encoding': 4.2.0
       '@smithy/util-utf8': 4.2.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-uri-escape@4.2.0':
     dependencies:
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-utf8@2.3.0':
     dependencies:
       '@smithy/util-buffer-from': 2.2.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/util-utf8@4.2.0':
     dependencies:
       '@smithy/util-buffer-from': 4.2.0
       tslib: 2.8.1
+    optional: true
 
   '@smithy/uuid@1.1.0':
     dependencies:
       tslib: 2.8.1
+    optional: true
 
   '@stablelib/base64@1.0.1': {}
 
@@ -3359,17 +3493,23 @@ snapshots:
 
   '@tokenizer/token@0.3.0': {}
 
-  '@trycua/cua-driver-darwin-arm64@0.32.0': {}
+  '@trycua/cua-driver-darwin-arm64@0.32.0':
+    optional: true
 
-  '@trycua/cua-driver-darwin-x64@0.32.0': {}
+  '@trycua/cua-driver-darwin-x64@0.32.0':
+    optional: true
 
-  '@trycua/cua-driver-linux-arm64-gnu@0.32.0': {}
+  '@trycua/cua-driver-linux-arm64-gnu@0.32.0':
+    optional: true
 
-  '@trycua/cua-driver-linux-x64-gnu@0.32.0': {}
+  '@trycua/cua-driver-linux-x64-gnu@0.32.0':
+    optional: true
 
-  '@trycua/cua-driver-win32-arm64-msvc@0.32.0': {}
+  '@trycua/cua-driver-win32-arm64-msvc@0.32.0':
+    optional: true
 
-  '@trycua/cua-driver-win32-x64-msvc@0.32.0': {}
+  '@trycua/cua-driver-win32-x64-msvc@0.32.0':
+    optional: true
 
   '@trycua/cua-driver@0.32.0':
     dependencies:
@@ -3393,21 +3533,29 @@ snapshots:
 
   '@ubjs/core@0.31.0-3': {}
 
-  '@ubjs/node-darwin-arm64@0.31.0-3': {}
+  '@ubjs/node-darwin-arm64@0.31.0-3':
+    optional: true
 
-  '@ubjs/node-darwin-x64@0.31.0-3': {}
+  '@ubjs/node-darwin-x64@0.31.0-3':
+    optional: true
 
-  '@ubjs/node-linux-arm64-gnu@0.31.0-3': {}
+  '@ubjs/node-linux-arm64-gnu@0.31.0-3':
+    optional: true
 
-  '@ubjs/node-linux-arm64-musl@0.31.0-3': {}
+  '@ubjs/node-linux-arm64-musl@0.31.0-3':
+    optional: true
 
-  '@ubjs/node-linux-x64-gnu@0.31.0-3': {}
+  '@ubjs/node-linux-x64-gnu@0.31.0-3':
+    optional: true
 
-  '@ubjs/node-linux-x64-musl@0.31.0-3': {}
+  '@ubjs/node-linux-x64-musl@0.31.0-3':
+    optional: true
 
-  '@ubjs/node-win32-arm64-msvc@0.31.0-3': {}
+  '@ubjs/node-win32-arm64-msvc@0.31.0-3':
+    optional: true
 
-  '@ubjs/node-win32-x64-msvc@0.31.0-3': {}
+  '@ubjs/node-win32-x64-msvc@0.31.0-3':
+    optional: true
 
   '@ubjs/node@0.31.0-3':
     optionalDependencies:
@@ -3489,7 +3637,8 @@ snapshots:
 
   bottleneck@2.19.5: {}
 
-  bowser@2.13.1: {}
+  bowser@2.13.1:
+    optional: true
 
   brace-expansion@2.0.2:
     dependencies:
@@ -3562,7 +3711,7 @@ snapshots:
 
   croner@10.0.1: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -3788,6 +3937,7 @@ snapshots:
   fast-xml-parser@5.3.4:
     dependencies:
       strnum: 2.1.2
+    optional: true
 
   fetch-blob@3.2.0:
     dependencies:
@@ -3825,7 +3975,7 @@ snapshots:
 
   foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   formdata-polyfill@4.0.10:
@@ -3924,7 +4074,8 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  has-flag@4.0.0: {}
+  has-flag@4.0.0:
+    optional: true
 
   has-symbols@1.1.0: {}
 
@@ -4629,7 +4780,8 @@ snapshots:
 
   strip-final-newline@4.0.0: {}
 
-  strnum@2.1.2: {}
+  strnum@2.1.2:
+    optional: true
 
   strtok3@10.6.2:
     dependencies:
@@ -4638,6 +4790,7 @@ snapshots:
   supports-color@7.2.0:
     dependencies:
       has-flag: 4.0.0
+    optional: true
 
   tar@7.5.22:
     dependencies:
